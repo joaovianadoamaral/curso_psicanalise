@@ -1,4 +1,4 @@
-# Café com Psicanálise - Landing Page
+# Landing Page - Psicanalise
 
 Landing page para o curso de psicanálise ministrado por Andreia Viana.
 
